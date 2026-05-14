@@ -48,9 +48,12 @@ No Python installation is required for the Windows package.
 
 Use Binance API keys with withdrawals disabled. Never use an API key with withdrawal permission for trading tools.
 
-## Screenshots
+## Product Page
 
-Screenshots will be added to the `/screenshots` folder.
+Screenshots, download details, and purchase information are available on Gumroad: 
+
+https://finega.gumroad.com/l/liquidity-ladder-terminal
+
 
 ## Documentation
 
