@@ -1,15 +1,13 @@
 # Disclaimer
 
-Liquidity Ladder Terminal is not financial advice and is not investment advice.
+Liquidity Ladder Terminal is provided as a local desktop utility for general workflow planning and organization. It is not financial advice, investment advice, legal advice, tax advice, or professional trading advice.
 
-This product is not a signal service. It is not an AI prediction tool. It does not predict the market, and it does not guarantee profit.
+This product is not a trading strategy, signal service, AI prediction tool, market prediction system, or profit system. It does not generate buy or sell signals, does not predict market direction, and does not guarantee profit or any specific result.
 
-The user is responsible for all trading decisions, all API permissions, all orders, and all cancellations made through their Binance account.
+Users are responsible for their own trading decisions, risk management, exchange account activity, account security, and any actions taken through their own exchange account.
 
-Binance API behavior may change over time. Exchange rules, symbol filters, balances, permissions, maintenance events, and API responses can affect live execution.
+Simulation, planning, preview, or organizational tools do not guarantee live results. Real market conditions, exchange rules, account permissions, liquidity, volatility, fees, order validation, connectivity, and user input may affect outcomes.
 
-Simulation Mode is provided for testing and planning, but Simulation Mode does not guarantee Live Mode behavior. Live trading depends on real Binance account conditions and exchange-side validation.
+Markets, including cryptocurrency markets, are volatile. Losses can occur.
 
-Crypto trading is risky. Market prices can move quickly, and losses can occur.
-
-The developer is not liable for trading losses, Binance errors, API issues, account issues, user mistakes, market volatility, rejected orders, failed cancellations, or any other result from using this software.
+The developer is not responsible for trading losses, exchange errors, user mistakes, account issues, API issues, rejected orders, connectivity issues, data delays, market volatility, or any other result connected to use of the product.

@@ -1,8 +1,31 @@
 # Liquidity Ladder Terminal
 
-Manual Binance ladder execution tool for accumulation and distribution orders.
+Documentation-only public page for Liquidity Ladder Terminal.
 
-Liquidity Ladder Terminal is a Windows desktop execution tool for Binance traders who want to build structured BUY and SELL ladders with more control. It is designed as a local execution assistant for traders who already have their own plan.
+## Documentation-Only Notice
+
+This repository contains general product documentation only.
+
+This repository does not contain:
+
+- source code
+- executable files
+- downloadable binaries
+- internal build files
+- API keys
+- configuration files
+- trading signals
+- financial advice
+
+## Product Overview
+
+Liquidity Ladder Terminal is a local Windows desktop utility designed for users who want to plan and manage ladder-style order workflows with more structure.
+
+The product is intended for users who already understand their own exchange account, trading responsibilities, and risk exposure. It may be used by Binance users as part of a personal planning workflow, but this repository does not provide detailed exchange setup or execution instructions.
+
+## Screenshot
+
+![Liquidity Ladder Terminal interface](screenshots/terminal.png)
 
 ## Important Positioning
 
@@ -11,58 +34,48 @@ Liquidity Ladder Terminal is a Windows desktop execution tool for Binance trader
 - Not financial advice
 - Does not predict the market
 - Does not guarantee profit
+- Users remain responsible for their own decisions and account activity
 
-## Features
+## General Feature Overview
 
-- Simulation Mode
-- Live Mode for Binance API
-- BUY and SELL ladder execution
-- Fixed price step mode
-- Percentage step mode
-- ATR 4H spacing
-- Fibonacci-based ladder planning
+- Ladder-style workflow planning
+- Accumulation and distribution layout support
+- Simulation-first workflow
 - Exposure preview
-- Binance symbol filter handling
-- Open orders fetch and cancel panel
-- Encrypted local API key storage
-- Windows ZIP package
-- No Python installation required
+- Local Windows desktop application
+- Documentation included with the product package
+- Safety-focused usage notes
 
-## Download / Purchase
+## Official Product Page
 
-Official Gumroad page:
-https://t.co/LkeoaUZAZ6
+Official product page:
 
-X profile:
-@thefinega
+https://finega.gumroad.com/l/liquidity-ladder-terminal
 
-## Windows ZIP Package
+## Repository Scope
 
-The product is delivered as a Windows ZIP package.
+This repository is not a distribution channel for the application.
 
-Extract the ZIP before running the application. Keep `LiquidityLadderTerminal.exe` and the `_internal` folder together in the same extracted folder. Do not move only the EXE file to another location.
+The Windows package is distributed only through the official product page.
 
-No Python installation is required for the Windows package.
+This repository is maintained only for general documentation and product transparency.
 
-## API Safety
+## Repository Notice
 
-Use Binance API keys with withdrawals disabled. Never use an API key with withdrawal permission for trading tools.
+This repository is provided for general product documentation only.
 
-## Screenshots
+It does not include the application source code, executable files, downloadable binaries, internal build files, API keys, or configuration files.
 
-Screenshots will be added to the `/screenshots` folder.
+The software itself is distributed separately through the official product page.
 
-## Documentation
+Product name, branding, and documentation may not be copied, reused, resold, or redistributed in a way that misrepresents ownership or affiliation.
 
-- [Quick Start](QUICK_START.md)
-- [Disclaimer](DISCLAIMER.md)
-- [Security](SECURITY.md)
-- [FAQ](FAQ.md)
-- [Installation](docs/installation.md)
-- [API Safety](docs/api-safety.md)
-- [Troubleshooting](docs/troubleshooting.md)
-- [Release Notes](docs/release-notes.md)
+## Documentation Links
 
-## Final Disclaimer
+- [DISCLAIMER.md](DISCLAIMER.md)
+- [FAQ.md](FAQ.md)
+- [SECURITY.md](SECURITY.md)
 
-Trading involves risk. Users are responsible for all orders placed through their Binance account.
+## Final Risk Note
+
+Trading and cryptocurrency-related activity involve risk. Users are responsible for their own decisions and account activity.

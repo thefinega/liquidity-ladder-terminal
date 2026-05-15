@@ -1,10 +1,18 @@
 # FAQ
 
-## Is this a trading strategy?
+## Is this repository the application source code?
 
-No. It is a manual execution tool. However, it sends dozens of automated orders in seconds.
+No. This repository is documentation-only. It does not include source code or executable files.
 
-## Does it generate signals?
+## Can I download the app from this repository?
+
+No. This repository is not a distribution channel. The official product page is listed in the README.
+
+## Is Liquidity Ladder Terminal a signal bot?
+
+No. It does not generate buy or sell signals.
+
+## Is it an AI trading bot?
 
 No.
 
@@ -12,30 +20,22 @@ No.
 
 No.
 
-## Does it require Python?
+## What is it for?
 
-No. The Windows ZIP package includes the application build.
+It is a local Windows desktop utility for users who want to plan and manage ladder-style order workflows with more structure.
 
-## Why is there an _internal folder?
+## Does it provide financial advice?
 
-The Windows app needs the included internal files to run correctly. Keep it with the EXE.
+No.
 
-## Can I move only the EXE to my desktop?
+## Why is the repository public?
 
-No. Keep the EXE and `_internal` folder together.
+To provide general product documentation and transparency only.
 
-## Does it store API keys?
+## Are API keys or configuration files included here?
 
-It stores keys locally in encrypted form if the user saves them.
+No.
 
-## Should I enable withdrawals on my Binance API key?
+## Where can I find the official product page?
 
-No, never.
-
-## Can I use Simulation Mode without API keys?
-
-Yes.
-
-## Is the source code included in this repo?
-
-No. This public repo is documentation-only.
+https://finega.gumroad.com/l/liquidity-ladder-terminal

@@ -1,21 +1,17 @@
-# Security and API Safety
+# Security
 
-Use a dedicated Binance API key for Liquidity Ladder Terminal.
+This repository does not contain source code, executable files, API keys, secrets, encrypted key files, or build artifacts.
 
-Recommended safety practices:
+Do not share API keys publicly.
 
-- Enable Reading.
-- Enable Spot & Margin Trading only if needed for Live Mode.
-- Disable Withdrawals.
-- Never use API keys with withdrawal permission.
-- Never share API keys.
-- Do not share screenshots containing API keys.
-- Use IP restrictions only if you understand how to configure them correctly.
-- Delete unused API keys.
-- Keep your computer secure.
-- Download only from the official Gumroad page:
-  https://t.co/LkeoaUZAZ6
+Do not upload screenshots containing private account information.
 
-This repository is documentation-only and does not contain the application source code.
+Download software only from the official product page listed in the README.
 
-The public GitHub repo does not contain source code or executable files.
+Be cautious with modified or reuploaded copies from unknown sources.
+
+Keep your local computer secure.
+
+If using any exchange-related desktop tool, use minimum necessary permissions and follow the exchange's official security guidance.
+
+This repository is documentation-only and is not used to distribute binaries.
