@@ -23,10 +23,6 @@ Liquidity Ladder Terminal is a local Windows desktop utility designed for users 
 
 The product is intended for users who already understand their own exchange account, trading responsibilities, and risk exposure. It may be used by Binance users as part of a personal planning workflow, but this repository does not provide detailed exchange setup or execution instructions.
 
-## Screenshot
-
-![Liquidity Ladder Terminal interface](screenshots/terminal.png)
-
 ## Important Positioning
 
 - Not a signal bot
